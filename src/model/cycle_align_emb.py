@@ -8,8 +8,6 @@ from tqdm import tqdm
 import errno
 
 import tensorflow as tf
-import tensorflow.contrib.layers as ly
-from tensorflow.python import debug as tf_debug
 
 from utils.callbacks import SGDWR, EarlyStopper, ModelChecker
 from utils.eval_helper import knn_accuracy_from_list, find_common_words
